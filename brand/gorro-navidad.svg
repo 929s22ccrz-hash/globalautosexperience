@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190">
+  <defs>
+    <linearGradient id="terciopelo" x1="0" y1="0.2" x2="1" y2="0.8">
+      <stop offset="0" stop-color="#e2343c"/>
+      <stop offset="0.45" stop-color="#c41a26"/>
+      <stop offset="1" stop-color="#7c0a14"/>
+    </linearGradient>
+    <linearGradient id="brillo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="piel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#f3f3f1"/>
+      <stop offset="1" stop-color="#d9dadc"/>
+    </linearGradient>
+    <radialGradient id="pompon" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.65" stop-color="#f1f1ef"/>
+      <stop offset="1" stop-color="#cfd0d3"/>
+    </radialGradient>
+  </defs>
+  <!-- Cuerpo: cono que se dobla hacia la derecha y cuelga -->
+  <path d="M30 150 C33 104 62 58 110 40 C146 27 182 38 196 74 C199 84 198 96 194 106 C186 90 172 80 158 80 C150 80 145 84 143 90 C150 110 158 128 170 150 Z" fill="url(#terciopelo)"/>
+  <!-- Pliegue y brillo del terciopelo -->
+  <path d="M143 90 C150 110 158 128 170 150 L160 150 C150 128 142 108 138 92 Z" fill="#6a0811" opacity="0.55"/>
+  <path d="M44 140 C48 104 72 66 112 50 C92 66 72 98 64 140 Z" fill="url(#brillo)"/>
+  <!-- Borde de piel (ligeramente curvo, como sobre una cabeza) -->
+  <path d="M16 142 Q100 118 184 142 Q190 146 190 154 L190 162 Q190 170 182 170 Q100 150 18 172 Q10 172 10 164 L10 152 Q10 145 16 142 Z" fill="url(#piel)"/>
+  <path d="M18 168 Q100 148 184 168" fill="none" stroke="#c9cacd" stroke-width="2" opacity="0.6"/>
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="34" cy="150" r="3"/><circle cx="62" cy="146" r="2.6"/><circle cx="92" cy="142" r="3"/>
+    <circle cx="122" cy="142" r="2.6"/><circle cx="150" cy="146" r="3"/><circle cx="174" cy="151" r="2.6"/>
+  </g>
+  <!-- Pompón -->
+  <circle cx="194" cy="112" r="20" fill="url(#pompon)"/>
+  <g fill="#ffffff" opacity="0.6"><circle cx="186" cy="104" r="4"/><circle cx="199" cy="108" r="3"/><circle cx="190" cy="118" r="3"/></g>
+</svg>
