@@ -3,7 +3,7 @@
 // · funciona sin señal (guarda la app y las fotos de la flota);
 // · muestra las notificaciones que envía el aviso programado.
 // ─────────────────────────────────────────────────────────────
-const CACHE = 'ga-prive-v5' // v5: calendario (separaciones y pico y placa) · v4: íconos de temporada (gorro de Navidad) · v2: fotos reales de la Prado TX gris
+const CACHE = 'ga-prive-v6' // v6: pantalla fija (sin zoom) y zoom propio en el visor de fotos · v5: calendario (separaciones y pico y placa) · v4: íconos de temporada (gorro de Navidad) · v2: fotos reales de la Prado TX gris
 const SHELL = ['/privado/', '/privado/manifest.webmanifest', '/privado/iconos/icono-192.png', '/brand/ga-mark.svg', '/brand/ga-lockup-white.png', '/contratos/arrendamiento-carros.pdf', '/contratos/arrendamiento-van.pdf', '/contratos/conduccion.pdf']
 
 self.addEventListener('install', (e) => {
