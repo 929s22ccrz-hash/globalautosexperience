@@ -52,16 +52,16 @@
         "sameAs": ["https://www.instagram.com/global__autos/", "https://www.tiktok.com/@globalautos"]
       }
     </script>
-    <script type="module" crossorigin src="/assets/main-BTkO_ZDe.js"></script>
+    <script type="module" crossorigin src="/assets/main-wMO5_NQ5.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/proteccion-DLRc0HR9.js">
     <link rel="modulepreload" crossorigin href="/assets/shared-DDWMtGA2.js">
     <link rel="modulepreload" crossorigin href="/assets/bind-config-CEFo9hw9.js">
     <link rel="modulepreload" crossorigin href="/assets/consent-XkNPD3w1.js">
-    <link rel="modulepreload" crossorigin href="/assets/navidad-D37nPbck.js">
+    <link rel="modulepreload" crossorigin href="/assets/navidad-BYf9ghC2.js">
     <link rel="modulepreload" crossorigin href="/assets/fleet-DBreGxDQ.js">
     <link rel="stylesheet" crossorigin href="/assets/proteccion-D0EtI-Aj.css">
     <link rel="stylesheet" crossorigin href="/assets/navidad-Cd5hn0gN.css">
-    <link rel="stylesheet" crossorigin href="/assets/main-Dot6oXv9.css">
+    <link rel="stylesheet" crossorigin href="/assets/main-DCG4uN7-.css">
     <link rel="stylesheet" crossorigin href="/assets/latin-700-CklcGGL1.css">
   </head>
   <body class="is-loading" id="top">
@@ -166,127 +166,41 @@
 
     <main id="main">
       <section class="hero theme-dark" data-section="hero" aria-label="Inicio">
+  <!-- Inicio (dic. 2026): solo el logo de la marca, vivo. Sin auto y sin historia con scroll.
+       Capas: resplandor → logo 3D en cromo (worker) → línea del horizonte → interfaz.
+       El logo plano (mismo SVG oficial) se ve al instante y queda si no hay 3D. -->
   <div class="hero__stage" data-hero-stage>
-    <!-- Logo gigante en contorno plateado detrás del auto. Los trazados se cargan desde
-         /brand/ga-wordmark.svg y /brand/ga-mark.svg (fuente única del logo). -->
-    <svg class="hero__defs" width="0" height="0" aria-hidden="true" focusable="false">
-        <defs>
-          <linearGradient id="hero-chrome" x1="0" y1="0" x2="1" y2="0.35" gradientUnits="objectBoundingBox">
-            <stop offset="0" stop-color="#5d6065" />
-            <stop offset="0.2" stop-color="#e9ebee" />
-            <stop offset="0.36" stop-color="#8a8d93" />
-            <stop offset="0.52" stop-color="#fafbfc" />
-            <stop offset="0.7" stop-color="#7b7e84" />
-            <stop offset="0.86" stop-color="#d6d8dc" />
-            <stop offset="1" stop-color="#5f6267" />
-          </linearGradient>
-        </defs>
-    </svg>
-    <div class="hero__wordmark" aria-hidden="true">
-      <div class="hero__wordmark-track" data-hero-wordmark>
-      <div class="hero__wordmark-inner" data-hero-wordmark-inner>
-        <svg class="hero__logo hero__logo--wordmark" viewBox="0 0 984 107" preserveAspectRatio="xMidYMid meet" focusable="false">
-          <path data-hero-logo="wordmark" />
-        </svg>
-        <svg class="hero__logo hero__logo--mark" viewBox="0 0 758 360" preserveAspectRatio="xMidYMid meet" focusable="false">
-          <path data-hero-logo="mark" />
-        </svg>
-      </div>
-      </div>
-    </div>
-
-    <!-- Póster: render estático del auto (mismo encuadre que el 3D). Se ve al instante
-         y hace un fundido cruzado al 3D en vivo cuando el worker lo tiene listo. -->
-    <picture class="hero__poster">
-      <source media="(max-width: 899px), (orientation: portrait)" srcset="/img/hero/poster-mobile.webp" />
-      <img
-        class="hero__fallback"
-        src="/img/hero/poster-desktop.webp"
-        alt=""
-        width="2160"
-        height="1350"
-        decoding="async"
-        fetchpriority="high"
-        data-hero-fallback
-      />
-    </picture>
+    <div class="hero__glow" aria-hidden="true"></div>
     <canvas class="hero__canvas" data-hero-canvas aria-hidden="true"></canvas>
+    <div class="hero__horizon" data-hero-horizon aria-hidden="true"><span></span></div>
     <div class="hero__vignette" aria-hidden="true"></div>
   </div>
 
-  <div class="hero__ui">
-    <div class="hero__top">
-      <p class="label label--line hero__label" data-hero-fade>Renta de autos de lujo<span class="hero__label-sep"> · </span><span class="hero__label-city">Medellín, Colombia</span></p>
+  <div class="hero__ui" data-hero-ui>
+    <p class="label label--line hero__label" data-hero-fade>Renta de autos de lujo<span class="hero__label-sep"> · </span><span class="hero__label-city">Medellín, Colombia</span></p>
 
-      <ul class="hero__hud" aria-label="Servicios incluidos" data-hero-fade>
-        <li class="hero__hud-item"><span class="hero__hud-num">01</span><span>Entrega a domicilio</span></li>
-        <li class="hero__hud-item"><span class="hero__hud-num">02</span><span>Atención 24/7</span></li>
-        <li class="hero__hud-item"><span class="hero__hud-num">03</span><span>Servicio con chofer</span></li>
-      </ul>
-    </div>
-
-    <div class="hero__copy">
-      <div class="hero__statement hero__statement--1" data-hero-statement="1">
-        <h1 class="hero__title" data-hero-title>
-          <span class="hero__title-line">El lujo no</span>
-          <span class="hero__title-line">se alquila.</span>
-          <em class="hero__title-line hero__title-em">Se vive.</em>
-        </h1>
-      </div>
-
-      <div class="hero__statement hero__statement--2" data-hero-statement="2">
-        <p class="hero__say" data-hero-say>
-          <span class="hero__say-line">Entregado en tu puerta,</span>
-          <span class="hero__say-line">hotel o aeropuerto <span class="hero__dash">—</span></span>
-          <span class="hero__say-line"><em>en Medellín.</em></span>
-        </p>
-      </div>
-
-      <div class="hero__statement hero__statement--3" data-hero-statement="3">
-        <p class="hero__say" data-hero-say>
-          <span class="hero__say-line">Una colección privada</span>
-          <span class="hero__say-line">de máquinas</span>
-          <span class="hero__say-line"><em>excepcionales.</em></span>
-        </p>
-        <div class="hero__ctas" data-hero-ctas>
-          <a class="btn btn--chrome" href="#flota" data-magnetic>
-            <span>Explorar la flota</span>
-            <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.2" /></svg>
-          </a>
-          <a class="btn" href="#" data-config="whatsapp-link" data-magnetic>
-            <span>Reservar por WhatsApp</span>
-          </a>
-        </div>
-      </div>
-    </div>
+    <h1 class="hero__brand">
+      <span class="sr-only">Global Autos — Luxury Car Rentals. Renta de autos de lujo en Medellín. El lujo no se alquila. Se vive.</span>
+      <span class="hero__lockup" data-hero-lockup aria-hidden="true">
+        <span class="hero__flat" data-hero-flat>
+          <span class="brand-logo brand-logo--lockup brand-logo--chrome hero__flat-logo"><span class="hero__flat-sheen" data-hero-sheen></span></span>
+        </span>
+      </span>
+    </h1>
 
     <div class="hero__bottom">
-      <div class="hero__scroll" data-hero-fade>
-        <span class="hero__scroll-line" aria-hidden="true"><span></span></span>
-        <span class="hero__scroll-text">Desliza para descubrir</span>
-        <span class="hero__steps" aria-hidden="true">
-          <span class="hero__steps-current" data-hero-step>01</span>
-          <span class="hero__steps-sep"></span>
-          <span>03</span>
-        </span>
+      <div class="hero__ctas" data-hero-fade>
+        <a class="btn btn--chrome" href="#flota" data-magnetic>
+          <span>Explorar la flota</span>
+          <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.2" /></svg>
+        </a>
+        <a class="btn" href="#" data-config="whatsapp-link" data-magnetic>
+          <span>Reservar por WhatsApp</span>
+        </a>
       </div>
-
-      <div class="hero__paint" role="group" aria-labelledby="hero-paint-label" data-hero-fade data-hero-paint>
-        <div class="hero__paint-head">
-          <span class="hero__paint-label" id="hero-paint-label">Pintura <span class="hero__paint-note">· <span class="hero__paint-brand">Toyota </span>4Runner</span></span>
-          <span class="hero__paint-name" aria-live="polite"><span data-hero-paint-name>Plata Lunar</span></span>
-        </div>
-        <div class="hero__swatches">
-          <button class="hero__swatch hero__swatch--obsidiana" type="button" data-paint="obsidiana" aria-pressed="false" aria-label="Negro Obsidiana">
-            <span class="hero__swatch-dot" aria-hidden="true"></span>
-          </button>
-          <button class="hero__swatch hero__swatch--lunar" type="button" data-paint="lunar" aria-pressed="true" aria-label="Plata Lunar">
-            <span class="hero__swatch-dot" aria-hidden="true"></span>
-          </button>
-          <button class="hero__swatch hero__swatch--perla" type="button" data-paint="perla" aria-pressed="false" aria-label="Blanco Perla">
-            <span class="hero__swatch-dot" aria-hidden="true"></span>
-          </button>
-        </div>
+      <div class="hero__scroll" data-hero-fade aria-hidden="true">
+        <span class="hero__scroll-line"><span></span></span>
+        <span class="hero__scroll-text">Desliza</span>
       </div>
     </div>
   </div>
